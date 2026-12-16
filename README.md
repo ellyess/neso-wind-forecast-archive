@@ -37,4 +37,5 @@ to release assets or a bucket.
 ## Licence and attribution
 
 The data is published by NESO under the NESO Open Data Licence. Supported by National Energy SO
-Open Data. The code in this repository was written with Claude Code.
+Open Data. This is my own archive, not affiliated with or endorsed by NESO. The
+licence is at https://www.neso.energy/data-portal/ngeso-open-licence. The code in this repository was written with Claude Code.
