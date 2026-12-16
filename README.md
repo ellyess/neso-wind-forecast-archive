@@ -34,6 +34,13 @@ About 4.6 MB a day (two wind-farm files and 24 national files), so roughly 1.7 G
 most, and less when runs are skipped. Review at about six months, before the repository passes 1 GB: the wind-farm files could move
 to release assets or a bucket.
 
+## See also
+
+[geoffhancock/neso-wind-forecast-archive](https://github.com/geoffhancock/neso-wind-forecast-archive)
+has archived the same dataset since 10 April 2026, about five or six times a day. It is the longer
+record, and the better one for the wind-farm file. This archive keeps every hourly reissue of the
+national file, from 15 December 2026.
+
 ## Licence and attribution
 
 The data is published by NESO under the NESO Open Data Licence. Supported by National Energy SO
